@@ -3,7 +3,7 @@ const servo = 18;
 I2C1.setup();
 let angAnterior = 0
 let mpu = require("MPU6050").connect(I2C1);
-let angulo = new Array(100).fill(0);
+let angulo = new Array(20).fill(0);
 
 setInterval(() =>
 {
@@ -45,5 +45,6 @@ setInterval(() =>
     // Serial1.print("Ay:" + acc[1].toFixed(2) + ",");
     // Serial1.print("Az:" + acc[2].toFixed(2) + "\r\n");
 
+    console.log(anguloMedia);
 }, 100)
 
